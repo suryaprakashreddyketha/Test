@@ -1,6 +1,6 @@
 tasks = []
 
-def show_menu():
+def show_menu()
     print("\nTo-Do List")
     print("1. Add Task")
     print("2. View Tasks")

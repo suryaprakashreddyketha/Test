@@ -1,4 +1,4 @@
-import time
+import tim
 
 seconds = int(input("Enter time in seconds: "))
 
